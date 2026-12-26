@@ -1,2 +1,2 @@
-# hello ji
-# mount fuji
+#hello ji
+mount fuji
